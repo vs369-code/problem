@@ -1,4 +1,4 @@
-'''#Input radius and print the area and circumference of a circle (use 3.14159).
+#Input radius and print the area and circumference of a circle (use 3.14159).
 r = int(input("Enter radius:"))
 print(f"Area of circle:{3.14 * r * r}")
 print(f"Circumference of circle:{2*3.14*r}")
@@ -81,7 +81,7 @@ if year % 400 == 0:
 elif year % 4 == 0 and year % 100 != 0:
     print("Leap Year")
 else:
-    print("Not a Leap Year")'''
+    print("Not a Leap Year")
 
 #Check whether an input character is a vowel or a consonant.
 chara = input("Enter character:")
