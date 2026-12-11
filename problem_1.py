@@ -1,10 +1,33 @@
-#Print Hello, World! and your name on two separate lines.
-print("Hello, world!")
+start = 1 #starting value
+while start <=5: #condition 
+    print(start) #work
+    start += 1 #value change
 
-#Take two numbers from the user and print their sum, difference, product and quotient.
-a = int(input("Enter first number:"))
-b = int(input("Enter second number:"))
-print(f"sum of two number is:{a+b}")
-print(f"difference of two number is:{a - b}")
-print(f"product of two number is:{a*b}")
-print(f"quotient of two number is:{a/b}")
+for i in range(1, 6):
+    print(i)
+
+i = 1
+while i <= 5:
+
+    print(i)
+    i = i + 1
+
+for i in range(1, 6):
+    print(i)    
+
+'''
+i = 1
+while i <= 5:
+    print(i) #example of infinite loops
+i += 1   '''
+
+for i in range(1, 11):
+    print(i)
+
+total = 0
+
+for i in range(1, 11):
+    total +=i
+    
+print(total)    
+
